@@ -1,0 +1,9 @@
+node_modules/
+reports/
+snapshots/
+shots1920/
+.engine_probe.mjs
+_probe*.mjs
+.p*.mjs
+.q*.mjs
+scripts/__pycache__/

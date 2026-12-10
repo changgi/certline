@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Certline">
+<rect width="64" height="64" rx="13" fill="#3d2436"/>
+<path d="M20 13h16l8 8v30H20z" fill="none" stroke="#ece0e8" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M36 13v8h8" fill="none" stroke="#ece0e8" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M26 29h12M26 36h12M26 43h7" stroke="#ece0e8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+<circle cx="46" cy="46" r="9" fill="#7a5410"/>
+<path d="M42.6 46l2.4 2.6 4.4-5" stroke="#f4e9d2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
