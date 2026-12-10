@@ -56,6 +56,12 @@
   .specimen .mini th:nth-child(1), .specimen .mini td:nth-child(1) { width: 42%; }
   .specimen .mini th:nth-child(2), .specimen .mini td:nth-child(2) { width: 26%; }
   .specimen .mini th:nth-child(3), .specimen .mini td:nth-child(3) { width: 32%; }
+  .toolbar__right { flex-wrap: wrap; min-width: 0; }
+  .segmented { flex-wrap: wrap; max-width: 100%; }
+  @media (max-width: 640px) {
+    .segmented { width: 100%; }
+    .segmented .seg, .segmented .seg2 { flex: 1 1 auto; padding: 0 10px; }
+  }
   .stackbar { display: flex; gap: 2px; height: 12px; margin: 4px 0 8px; border-radius: 3px; overflow: hidden; background: var(--rule-2); }
   .stackbar i { display: block; height: 100%; }
   .stackbar i[data-k="good"] { background: var(--navy); }
