@@ -6,4 +6,5 @@ shots1920/
 _probe*.mjs
 .p*.mjs
 .q*.mjs
+__pycache__/
 scripts/__pycache__/
